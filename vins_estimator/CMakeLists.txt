@@ -6,7 +6,6 @@ set(CMAKE_CXX_FLAGS "-std=c++14")
 #-DEIGEN_USE_MKL_ALL")
 set(CMAKE_CXX_FLAGS_RELEASE "-O3 -Wall -g")
 
-set(OpenCV_DIR "~/opencv/opencv-3.4.12/build")
 set(cv_bridge_DIR /usr/local/share/cv_bridge/cmake)  
 
 find_package(catkin REQUIRED COMPONENTS
@@ -19,7 +18,7 @@ find_package(catkin REQUIRED COMPONENTS
     camera_models
     image_transport)
 
-find_package(OpenCV REQUIRED)
+find_package(OpenCV 4.6 REQUIRED)
 
 # message(WARNING "OpenCV_VERSION: ${OpenCV_VERSION}")
 

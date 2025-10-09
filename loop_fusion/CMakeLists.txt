@@ -3,10 +3,8 @@ project(loop_fusion)
 
 set(CMAKE_BUILD_TYPE "Release")
 set(CMAKE_CXX_FLAGS "-std=c++14")
-#-DEIGEN_USE_MKL_ALL")
 set(CMAKE_CXX_FLAGS_RELEASE "-O3 -Wall -g")
 
-set(OpenCV_DIR "~/opencv/opencv-3.4.12/build")
 set(cv_bridge_DIR /usr/local/share/cv_bridge/cmake)  
 
 find_package(catkin REQUIRED COMPONENTS
@@ -18,7 +16,7 @@ find_package(catkin REQUIRED COMPONENTS
     roslib
     )
 
-find_package(OpenCV)
+find_package(OpenCV 4.6 REQUIRED)
 
 
 find_package(Ceres REQUIRED)
